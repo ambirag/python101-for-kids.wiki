@@ -217,3 +217,102 @@ File: ip.py
 
 ***
 
+### 20 - bubble sort not working fix
+```
+def bubbleSort(arr):
+    n = len(arr)
+ 
+    # Traverse through all array elements
+    for i in range(n):
+ 
+        # Last i elements are already in place
+        for j in range(0, n-i-1):
+ 
+            # traverse the array from 0 to n-i-1
+            # Swap if the element found is greater
+            # than the next element
+            if arr[j] > arr[j+1] :
+                arr[j], arr[j+1] = arr[j], arr[j+1]
+
+arr = [64, 34, 25, 12, 22, 11, 90]
+bubbleSort(arr)
+ 
+print ("Sorted array is:")
+for i in range(len(arr)):
+    print ("%d" %arr[i]),
+```
+Answer:
+
+File: bubble.py
+
+***
+
+### 21 Recursion is not working fix 
+
+```
+def factorial(n):
+    print("factorial has been called with n = " + str(n))
+    if n == 1:
+        return 1
+    else:
+        res = factorial(n-1)
+        print("intermediate result for ", n, " * factorial(" ,n-1, "): ",res)
+        return res	
+
+print(factorial(5))
+```
+
+***
+### 22 - Sets
+**A set contains an unordered collection of unique and immutable objects. **
+```
+x=set(['A', ' ', 'i', 'h', 'l', 'o', 'n', 'P', 'r', 'u', 't', 'a', 'y', 'T','T'])
+print(x)
+```
+
+Answer:
+
+file: sets.py
+
+***
+### 23 - Frozen sets - what is the output?
+```
+cities = frozenset(["Frankfurt", "Basel","Freiburg"])
+
+cities.add("Strasbourg")
+print(cities)
+```
+file: frozenset.py
+
+***
+### 24 - write the order of prints
+```
+def f():
+    global s
+    print(s)
+    s = "That's clear."
+    print(s) 
+
+
+s = "Python is great!" 
+f()
+print(s)
+```
+
+answer:
+
+file: function.py
+
+***
+
+### 25 find if identity of x and y would be same in all 3 print statement or not and why?
+```
+x = 3
+print(id(x))
+y = x
+print(id(y))
+y = 2
+print(id(y))
+```
+
+file: memloc.py
