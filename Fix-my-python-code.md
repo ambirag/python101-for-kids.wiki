@@ -217,7 +217,88 @@ File: ip.py
 
 ***
 
-### 20 - bubble sort not working fix
+### 20 - Sets
+**A set contains an unordered collection of unique and immutable objects. **
+```
+x=set(['A', ' ', 'i', 'h', 'l', 'o', 'n', 'P', 'r', 'u', 't', 'a', 'y', 'T','T'])
+print(x)
+```
+
+Answer:
+
+file: sets.py
+
+***
+### 21 - Frozen sets - what is the output?
+```
+cities = frozenset(["Frankfurt", "Basel","Freiburg"])
+
+cities.add("Strasbourg")
+print(cities)
+```
+file: frozenset.py
+
+***
+### 22 - write the order of prints
+```
+def f():
+    global s
+    print(s)
+    s = "That's clear."
+    print(s) 
+
+
+s = "Python is great!" 
+f()
+print(s)
+```
+
+answer:
+
+file: function.py
+
+***
+
+### 23 find if identity of x and y would be same in all 3 print statement or not and why?
+```
+x = 3
+print(id(x))
+y = x
+print(id(y))
+y = 2
+print(id(y))
+```
+
+file: memloc.py
+
+***
+
+### 24 - shallow copy - what will be the output?
+```
+colours1 = ["red", "green"]
+colours2 = colours1
+print("colours1:" + str(colours1))
+print("colours2:" + str(colours2))
+colours2[1] = "blue"
+
+print("colours1:" + str(colours1))
+print("colours2:" + str(colours2))
+```
+
+Answer:
+
+file: shallow_copy.py
+
+***
+### 25 - what is the output?
+```
+a = [1,2,3,4]
+b = [17,12,11,10]
+r=map(lambda x,y:x+y, a,b)
+print(list(r))
+
+```
+### 26 - bubble sort not working fix
 ```
 def bubbleSort(arr):
     n = len(arr)
@@ -247,7 +328,7 @@ File: bubble.py
 
 ***
 
-### 21 Recursion is not working fix 
+### 27 Recursion is not working fix 
 
 ```
 def factorial(n):
@@ -263,56 +344,3 @@ print(factorial(5))
 ```
 
 ***
-### 22 - Sets
-**A set contains an unordered collection of unique and immutable objects. **
-```
-x=set(['A', ' ', 'i', 'h', 'l', 'o', 'n', 'P', 'r', 'u', 't', 'a', 'y', 'T','T'])
-print(x)
-```
-
-Answer:
-
-file: sets.py
-
-***
-### 23 - Frozen sets - what is the output?
-```
-cities = frozenset(["Frankfurt", "Basel","Freiburg"])
-
-cities.add("Strasbourg")
-print(cities)
-```
-file: frozenset.py
-
-***
-### 24 - write the order of prints
-```
-def f():
-    global s
-    print(s)
-    s = "That's clear."
-    print(s) 
-
-
-s = "Python is great!" 
-f()
-print(s)
-```
-
-answer:
-
-file: function.py
-
-***
-
-### 25 find if identity of x and y would be same in all 3 print statement or not and why?
-```
-x = 3
-print(id(x))
-y = x
-print(id(y))
-y = 2
-print(id(y))
-```
-
-file: memloc.py
